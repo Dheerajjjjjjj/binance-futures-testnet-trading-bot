@@ -1,0 +1,68 @@
+2026-02-20 16:27:40,612 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:28:18,772 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:28:55,015 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:28:56,097 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:28:56,889 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 16:28:57,753 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-20 16:29:24,113 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:29:25,176 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:29:25,949 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-20 16:29:26,724 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-20 16:34:26,405 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:34:27,149 - INFO - Initializing Binance Futures Testnet client
+2026-02-20 16:34:27,912 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-20 16:34:28,688 - INFO - Order response: {'orderId': 12414596829, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJdbb7bc27d408b429bffb13', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771585468338}
+2026-02-21 00:04:05,533 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:04:06,869 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:04:07,503 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:04:08,255 - INFO - Order response: {'orderId': 12422402825, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJed269bc203b57e325d6618', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612448491}
+2026-02-21 00:05:02,892 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:05:03,824 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:05:04,436 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:05:05,096 - INFO - Order response: {'orderId': 12422418702, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ208db634d45ef714a0a7e1', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612505309}
+2026-02-21 00:05:05,096 - INFO - Placing LIMIT order: BUY 0.003 BTCUSDT at 30000
+2026-02-21 00:05:05,221 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 00:05:56,472 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:05:57,197 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:05:57,844 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:05:58,717 - INFO - Order response: {'orderId': 12422434933, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3d4118feef9d8a735c4e60', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612558959}
+2026-02-21 00:05:58,717 - INFO - Placing LIMIT order: BUY 0.003 BTCUSDT at 30000
+2026-02-21 00:05:58,839 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 00:06:49,474 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:06:50,448 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:06:51,131 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:06:52,014 - INFO - Order response: {'orderId': 12422450012, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa84becd4d5edc2ed24726d', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612612251}
+2026-02-21 00:06:52,014 - INFO - Placing LIMIT order: BUY 0.003 BTCUSDT at 30000
+2026-02-21 00:06:52,135 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 00:08:51,365 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:08:52,193 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:08:52,840 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:08:53,506 - INFO - Order response: {'orderId': 12422483269, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7dcb34b048c49fb7b83d04', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612733740}
+2026-02-21 00:08:53,507 - INFO - Placing LIMIT order: BUY 0.003 BTCUSDT at 30000
+2026-02-21 00:08:53,629 - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 00:10:48,562 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:10:49,530 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:10:50,210 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:10:50,914 - INFO - Order response: {'orderId': 12422515133, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa3a3588603a1a32e0021d9', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612851147}
+2026-02-21 00:10:50,914 - INFO - Placing LIMIT order: BUY 0.004 BTCUSDT at 30000
+2026-02-21 00:10:51,092 - INFO - Order response: {'orderId': 12422515210, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJeb9ad7d592148357bf19b1', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.004', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612851303}
+2026-02-21 00:11:51,957 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:11:52,884 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:11:53,582 - INFO - Order response: {'orderId': 12422533303, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe685977dc51d397f9db827', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612913803}
+2026-02-21 00:11:53,583 - INFO - Placing LIMIT order: BUY 0.004 BTCUSDT at 30000
+2026-02-21 00:11:53,973 - INFO - Order response: {'orderId': 12422533464, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ458d543a6b6157dfea23ea', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.004', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771612914211}
+2026-02-21 00:20:13,815 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:20:14,716 - INFO - CLI arguments received
+2026-02-21 00:20:14,716 - INFO - Namespace(symbol='BTCUSDT', side='BUY', type='MARKET', quantity=0.003, price=None)
+2026-02-21 00:20:14,716 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:20:15,352 - INFO - Order response: {'orderId': 12422674106, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJcda41e98e7d312ee4f083f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771613415586}
+2026-02-21 00:22:15,400 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:22:16,254 - INFO - CLI arguments received
+2026-02-21 00:22:16,254 - INFO - Namespace(symbol='BTCUSDT', side='BUY', type='LIMIT', quantity=0.004, price=30000.0)
+2026-02-21 00:22:16,254 - INFO - Placing LIMIT order: BUY 0.004 BTCUSDT at 30000.0
+2026-02-21 00:22:16,932 - INFO - Order response: {'orderId': 12422706537, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ1b312a02d6d4ec10afc18a', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.004', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771613537156}
+2026-02-21 00:24:17,953 - INFO - Initializing Binance Futures Testnet client
+2026-02-21 00:24:18,919 - INFO - Placing MARKET order: BUY 0.003 BTCUSDT
+2026-02-21 00:24:19,675 - INFO - Order response: {'orderId': 12422740152, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ62eff91d624dc2bae7a9d1', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771613659871}
+2026-02-21 00:24:19,676 - INFO - Placing LIMIT order: BUY 0.004 BTCUSDT at 30000
+2026-02-21 00:24:19,838 - INFO - Order response: {'orderId': 12422740197, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf4719220a1bb9208e4a21c', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.004', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771613660079}
